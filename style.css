@@ -1,0 +1,53 @@
+body {
+  text-align: center;
+  font-family: cursive;
+  margin: 0;
+  background-color: blue;
+}
+.mainCard {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  border: 1px solid black;
+  padding: 70px 0px;
+  color: white;
+  border: none;
+}
+.weatherCard {
+  background-color: white;
+  color: black;
+  border: 1px solid transparent;
+  border-radius: 30px;
+  width: 40vw;
+  min-width: 280px;
+  margin: auto;
+  padding: 15px 0px;
+  box-shadow: 0px 0px 19px 5px rgba(0, 0, 0, 0.74);
+}
+.SearchMenu {
+  margin-bottom: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+.SearchMenu .searchbar {
+  font-size: 16px;
+  padding: 10px;
+  outline: none;
+  border: 1px solid black;
+  border-radius: 20px;
+}
+.btn {
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  font-size: 15px;
+  border: none;
+  border-radius: 20px;
+}
+.btn:hover {
+  cursor: pointer;
+}
